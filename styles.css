@@ -1,0 +1,104 @@
+/**
+Palette: https://scrimba.com/links/hometown-palette
+RED: #E63946
+LIGHT: #F1FAEE
+AQUA: #A8DADC
+LIGHT BLUE: #457B9D
+DARK BLUE: #1D3557
+
+*/
+
+/* Reset / basics */
+body {
+    margin: 0;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif
+}
+
+img {
+    width: 120px;
+}
+
+/* Hero */
+#hero {
+    background-image: url(images/aarhus-city.jpg);
+    padding: 50px 20px;
+    background-size: cover;
+    background-position: center;
+}
+
+h1 {
+    color: #ffffff;
+    padding: 5px 10px;
+    background-color: #A8DADC;
+    font-size: 48px;
+}
+
+h2 {
+    color: #ffffff;
+    padding: 5px 10px;
+    background-color: #1D3557;
+    font-size: 24px;
+}
+
+/* Activities section */
+#activities {
+    background-color: #F1FAEE;
+    padding: 40px 20px;
+}
+
+.section-title {
+    margin-bottom: 40px;
+}
+
+/* Wrapper for all 3 cards */
+.activities-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+/* Individual card */
+.activity-card {
+    width: 260px;
+    text-align: center;
+}
+
+/* Images */
+.activity-card img {
+    width: 150px;
+    height: 100px;
+    object-fit: cover;
+    border: 5px solid #457B9D;
+    border-radius: 10px;
+}
+
+#guide {
+    width: 600px;              
+    margin: 50px auto;
+    padding: 30px;
+    background: #dde5b6;
+    color: #432818;
+    border-bottom: 8px solid #adc178;
+    border-radius: 10px;
+    
+    display: flex;
+    flex-direction: row;       /* image and text side by side */
+    align-items: center;       /* vertically center image and text */
+    justify-content: center;   /* horizontally center the whole content */
+    gap: 20px;                 /* space between image and text */
+}
+
+#guide-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 10px;       
+}
+
+#guide-text {
+    display: flex;
+    flex-direction: column;    /* stack text vertically */
+    justify-content: center;   /* center text vertically in its container */
+    align-items: center;       /* center text horizontally */
+    text-align: center;        /* center multi-line text */
+}
